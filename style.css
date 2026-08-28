@@ -1,0 +1,256 @@
+* {
+    margin: 5px;
+    padding-top: 3px;
+}
+
+body {
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    color: #4f0303;
+    line-height: 1.0;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#head1 {
+    text-decoration: none;
+    padding: 3px 10px;
+    border-radius: 20px;
+    color: #4f0303;
+    border: 2px solid #4f0303;
+    transition: background-color 0.5s;  
+}
+
+#head2 {
+    text-decoration: none;
+    padding: 3px 10px;
+    border-radius: 20px;
+    color: #4f0303;
+    border: 2px solid #4f0303;
+    position: absolute;
+    right: 5px;
+    transition: background-color 0.5s; 
+}
+
+#head1:hover, #head2:hover {
+    background-color: #4f030387;
+}
+
+.pic1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pic1 img {
+    width: 400px;
+}
+
+.ramkaps {
+    text-align: center;
+    margin-top: -300px;
+}
+
+#ramkap {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#treegh {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 300px 20px 50px 20px;
+    margin: 0 auto 20px auto;
+    max-width: 400px;
+}
+
+.treegh-block {
+    background: #ffffff;
+    border: 4px solid #4f0303;
+    border-radius: 16%;
+    padding: 30px 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.treegh-block h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #4f0303;
+    padding-bottom: 5px;
+    display: inline-block;
+    letter-spacing: normal;
+}
+
+.treegh-block p {
+    font-size: 14px;
+    line-height: 1.0;
+    margin: 3px 0;
+    color: #4f0303;
+}
+
+.treegh-block .emoji-line {
+    margin-top: 5px;
+    font-style: italic;
+    opacity: 0.85;
+    font-size: 14px;
+}
+
+/* ===== СЕКЦИЯ four ===== */
+#four {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    margin: 0 auto;
+    max-width: 700px;
+}
+
+.four-block {
+    background: #ffffff;
+    border: none;
+    border-radius: 16%;
+    padding: 30px 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.four-block h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #4f0303;
+    display: inline-block;
+    letter-spacing: normal;
+}
+
+.four-block .emoji-line {
+    margin-top: 15px;
+    font-style: italic;
+    opacity: 0.85;
+    font-size: 14px;
+}
+
+/* ===== ГАЛЕРЕЯ ===== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.art-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border: 3px solid #4f0303;
+    border-radius: 12%;
+    overflow: hidden;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.art-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+/* ===== ВТОРОЙ БЛОК ===== */
+#second {
+    padding-top: 40px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.okrug {
+    height: 500px;
+    width: 400px;
+    border: 4px solid #4f0303;
+    border-radius: 16%;
+}
+
+.pic2 {
+    position: relative;  
+    justify-content: center;
+    align-items: center;
+    padding-left: 140.7px;
+    padding-bottom: 100px;
+    margin-top: -40px;  
+}
+
+.pic2 img {
+    width: 300px;
+    position: absolute;
+}
+
+#regulus1 {
+    z-index: 1; 
+}
+
+#regulus4 {
+    position: relative;
+    transition: top 0.5s ease-in-out; 
+    z-index: 2; 
+}
+
+#regulus2 {
+    position: absolute;
+    top: 41.4%;
+    left: 74.4%;
+    transform: translate(-50%, -50%);
+    z-index: 3;  
+} 
+
+.comment2 {
+    position: relative;  
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+    padding-bottom: 100px;
+    margin-top: -600px;  
+}
+
+.click2 {
+    padding-left: 30px;
+    position: relative;
+    z-index: 4;
+}
+
+.click2 button {
+    display: block;
+    margin: 10px 0;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 20px;
+    background-color: white;
+    color: #4f0303;
+    border: 2px solid #4f0303;
+    transition: all 0.5s ease;
+    padding: 3px 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.click2 button:hover {
+    background-color: #4f030387;
+    transform: scale(1.05);
+}
+
+#com2 {
+    padding-left: 30px;
+    padding-top: 10px;
+}
